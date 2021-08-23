@@ -12,5 +12,5 @@ Manolo has created an entry point script for python to get the system informatio
 
 ## Updates
 EM: I haven't had a lot of time to work on this but I had some questions. Was anyone able to see their orgs system validation documents? Are we missing anything?
-Eric: I haven't but thinking about this process, I don't know how they would react to this because the validation document has to be static. We can't use anything other than a static pdf and rasterized images. We're trying to draw a line with our department, system is your responsibility and the packages are our responsibility. We don't validate our hardware anymore, if its on the cloud you can't validate that hardware.
+Eric: I haven't but thinking about this process, I don't know how they would react to this because the validation document has to be static. We can't use anything other than a static pdf and rasterized images. We're trying to draw a line with our department, system is your responsibility and the packages are our responsibility. We don't validate our hardware anymore, if its on the cloud you can't validate that hardware. I think the knitted document will actually work, just run this and the output is your proof.
 
